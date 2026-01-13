@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mir - Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Hero Section with Grape Image -->
+    <section id="home" class="hero">
+        <div class="hero-image">
+            <img src="grape-bg.jpg" alt="Green Grape Background" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Mir - Branding Director</h1>
+            <p class="hero-subtitle">직선으로 짜여진 공간에 덩쿨을 그리다.</p>
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">MIR</div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    브랜딩 디렉터로서 직선의 구조를 설계하고 
+                    그 안에서 유기적인 아름다움을 창조합니다. 
+                    브랜드의 본질을 찾아 시각적으로 표현하고, 사용자와 브랜드 간의 의미있는 연결고리를 만들어갑니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" class="works">
+        <div class="container">
+            <h2 class="section-title">Works</h2>
+            <div class="works-grid">
+                <div class="work-card">
+                    <a href="https://youtu.be/sOuuEgze0PU" target="_blank" class="work-link-wrapper">
+                        <div class="work-image work-youtube">
+                            <div class="work-overlay">
+                                <div class="play-button">
+                                    <i class="fab fa-youtube"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h3>Space K Motion Graphics</h3>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image work-todi">
+                        <img src="todi.jpg" alt="TODI club" class="work-img">
+                        <div class="work-overlay">
+                            <a href="#" class="work-link"><i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3>TODI club</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Office</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">MS Office (Excel, PPT, Word)</div>
+                        <div class="skill-item">Google Sheets</div>
+                        <div class="skill-item">Slack</div>
+                        <div class="skill-item">Notion</div>
+                        <div class="skill-item">Figma</div>
+                        <div class="skill-item">Gamma AI</div>
+                        <div class="skill-item">NotebookLM</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Design</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Photoshop</div>
+                        <div class="skill-item">Illustrator</div>
+                        <div class="skill-item">After Effect</div>
+                        <div class="skill-item">Premiere Pro</div>
+                        <div class="skill-item">Cinema 4D</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>ml3499@naver.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>010-3276-3384</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Mir - Green grapes are growing</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
